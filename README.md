@@ -1,92 +1,28 @@
-# 👋 Olá, eu sou Gabriel W. Soares (Open0Bit)
+# Gabriel Weverton Soares
 
-**Engenheiro de Software | Automação Financeira | Criador do Aegra Chrona**
+**Arquiteto de Soluções OT/IT (ISA-95) · Automação Industrial (CLP/SCADA · IEC 61131-3) · Engenharia de Software Backend**
 
-Desenvolvedor especializado em automação de estratégias, engenharia de portfólios e sistemas inteligentes aplicados ao mercado financeiro.  
-Transformo dados caóticos em decisões inteligentes, robôs disciplinados e plataformas que funcionam — mesmo quando o mercado decide não colaborar.
+15 anos de carreira sólida comprovada conectando operações industriais de alta criticidade à engenharia de software moderna. Base consolidada em plantas contínuas e engenharia terceirizada (**Ambev — 6 anos e 9 meses**, Usina Jaciara, Hazop Engenharia e projetos para ADM, Bunge, Cargill, Grupo Petrópolis e Louis Dreyfus), graduando em Engenharia de Software pela **UFMT** (50% concluído, CR 7,98) e detentor de **4 habilitações técnicas oficiais MEC/SISTEC** (Eletrotécnica, Eletromecânica, Eletrônica e Informática).
 
----
-
-## 🏢 Sobre mim
-
-Sou um engenheiro de software com experiência sólida em:
-
-- Robôs financeiros (NTSL, MQL5, Pine Script)
-- Portfólios quantitativos validados em SQX
-- Integração de dados estruturados da B3 (DDL)
-- Automação inteligente de estratégias
-- Telemetria, algoritmos e engenharia de sistemas
-
-Com anos de atuação em tecnologia e uma bagagem em liderança técnica na área industrial, hoje concentro minha energia no **SIOEI**, um sistema inteligente criado para trazer profissionalismo, automação e ciência de dados ao mercado financeiro.
-
-Sim, enquanto o mercado opera com emoção, eu prefiro operar com engenharia.
+🌐 **Portfólio & CV ATS:** [gabrielwsoares.vercel.app](https://gabrielwsoares.vercel.app)  
+💼 **LinkedIn:** [linkedin.com/in/gabriel-weverton-soares](https://www.linkedin.com/in/gabriel-weverton-soares)  
+🎓 **Currículo Lattes (CNPq):** [lattes.cnpq.br/0942074238596380](http://lattes.cnpq.br/0942074238596380)  
+🔬 **ORCID:** [orcid.org/0009-0002-1843-917X](https://orcid.org/0009-0002-1843-917X)  
+📧 **Contato:** gabriel.weverton.soares@gmail.com  
+📍 **Base:** Cuiabá – MT · Atuação Remota (Brasil) / Viagens Técnicas & Base SP
 
 ---
 
-## 🚀 O que eu desenvolvo
+### Frentes de Engenharia
 
-- **Robôs financeiros disciplinados** (porque disciplina humana é um recurso escasso)
-- **Sistemas que analisam e operam múltiplos mercados**
-- **Portfólios quantitativos** de alta performance
-- **Ferramentas de automação e análise** em Python, Java e C#
-- **Integrações avançadas com dados da B3**
-- **Estruturas automatizadas para backtests massivos**
+- **Arquitetura OT/IT & Automação Industrial (Agnóstico de Fabricante):** IEC 61131-3 (LD, FBD, ST, SFC, IL), malhas de controle, IHMs e SCADA em ecossistemas Siemens (TIA Portal), Rockwell (Studio 5000 / RSLogix), Schneider (EcoStruxure), Mitsubishi (GX Works), Omron (Sysmac) e ABB (Automation Builder).
+- **Redes Industriais & Protocolos (IEC 61784 · 14 protocolos):** PROFINET, PROFIBUS-DP/PA, EtherNet/IP, DeviceNet, Modbus (RTU/TCP), HART, AS-i, CANopen, BACnet, DNP3, IEC 61850, IEC 60870-5-104, OPC-UA e MQTT.
+- **Engenharia Backend, APIs & Dados:** TypeScript, Node.js, Python, Java, C#/.NET, C, PostgreSQL (modelagem relacional e RLS), APIs REST, OpenAPI/Swagger, webhooks, n8n, telemetria e testes automatizados.
+- **Boas Práticas de Segurança OT/IT & Cripto-agilidade:** Fundamentos de segmentação OT/IT, Modelo de Purdue (ISA-95), diretrizes ISA/IEC 62443, adequação prática à LGPD e técnicas de modularização criptográfica visando prontidão pós-quântica (PQC) em projetos sensíveis.
 
 ---
 
-## 📂 Repositórios em destaque
-
-### 🔷 **SIOEI**
-Sistema Inteligente de Operações e Estratégias de Investimento.  
-Meu projeto principal — automação profissional de estratégias e construção de portfólios inteligentes.
-
-### 🔷 **Portfólios SQX**
-Estratégias geradas, otimizadas e validadas em múltiplos mercados.
-
-### 🔷 **Robôs NTSL / MQL5**
-Robôs que operam sem reclamar, sem entrar em pânico e sem fazer revenge trade.
-
-### 🔷 **Automação em Python / Java**
-Códigos para telemetria, cálculos financeiros, DDL da B3, otimizações e automações.
-
----
-
-## 🧪 Tecnologias e Ferramentas
-
-**Linguagens:** Python, Java, C#, MQL5, Pine Script  
-**Plataformas:** Profit (NTSL), MetaTrader, TradingView, SQX  
-**Stack Financeiro:** Backtesting, DDL B3, otimização, análise multi-timeframe  
-**Engenharia:** Arquitetura de software, design patterns, automação, integrações  
-
----
-
-## 📊 Minha filosofia de trabalho
-
-- **Se pode ser automatizado, será automatizado.**
-- **Se pode ser mensurado, será analisado.**
-- **Se pode ser melhorado, será reescrito.**
-- **Se o mercado tentar me sabotar… o robô opera no meu lugar.**
-
----
-
-## 📫 Contato
-
-📧 E-mail:
-gabriel.weverton.soares@gmail.com  
-🔗 LinkedIn:
-www.linkedin.com/in/gabsonfire  
-🟦 ORCID:  
-https://orcid.org/0009-0002-1843-917X
-
----
-
-## 🧭 Roadmap pessoal
-
-- 🚀 Lançar a primeira versão pública do SIOEI  
-- 📈 Criar pipelines de validação contínua e automação via GitHub Actions  
-- 📚 Publicar artigos técnicos sobre quant, engenharia e automação  
-- 🤝 Abrir espaço para colaboração em projetos open source financeiros  
-
----
-
-**“Até o mercado merece uma solução profissional que funcione.”**  
+### Formação & Pesquisa
+- **UFMT** — Bacharelado em Engenharia de Software (em andamento · 50% concluído · CR 7,98)
+- **CENT (MEC/SISTEC)** — 4 Habilitações Técnicas Oficiais (Eletrotécnica, Eletromecânica, Eletrônica e Informática · 1.440h cada)
+- **Pesquisa & Extensão UFMT (870h SEI)** — *Moodle do Futuro* (720h) e *Universidade em Ação* (150h) · Projeto *S.I.O.E.I.* (Centelha MT)
